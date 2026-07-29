@@ -202,4 +202,4 @@ This project is for **educational purposes only**. All tools and vulnerable appl
 
 ---
 
-> **Built by Bhuva** — A hands-on cybersecurity lab portfolio demonstrating practical engineering and documentation skills.
+> **Built by Bhuvan** — A hands-on cybersecurity lab portfolio demonstrating practical engineering and documentation skills.
